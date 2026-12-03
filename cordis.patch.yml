@@ -1,0 +1,6 @@
+# agent-names bundle: one Host row that registers the address context and the
+# settings API, plus the Client half that adds the Settings > Names page.
+- insert:
+    - id: agent-names
+      name: 'dsh-agent-names'
+      config: {}

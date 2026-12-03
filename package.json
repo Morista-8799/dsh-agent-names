@@ -1,0 +1,45 @@
+{
+  "name": "dsh-agent-names",
+  "version": "1.0.0",
+  "description": "Set how the agent refers to itself and how it addresses you, from Settings - Names.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Morista-8799",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Morista-8799/dsh-agent-names.git"
+  },
+  "homepage": "https://github.com/Morista-8799/dsh-agent-names#readme",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "bundle",
+    "persona",
+    "names"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

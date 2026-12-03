@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent names",
+    "description": "Set how the agent refers to itself and how it addresses you, on Settings → Names. Applies to every session; a name you state in the conversation wins.",
+    "detail": "docs/DETAIL.md"
+  }
+}
