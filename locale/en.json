@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Agent names",
-    "description": "Set how the agent refers to itself and how it addresses you, on Settings → Names. Applies to every session; a name you state in the conversation wins.",
+    "description": "Set how the agent refers to itself and how it addresses you on Settings → Names; say \"call me X\" in any conversation to save it here for every session.",
     "detail": "docs/DETAIL.md"
   }
 }

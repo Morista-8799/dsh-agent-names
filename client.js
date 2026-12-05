@@ -23,7 +23,7 @@ window.__ModuleLoader__.load({
     const ZH = {
       label: '称呼',
       title: '称呼',
-      intro: '设定DeepSeek Harness如何自称以及对你的称呼。保存后从下一轮回复起对每个会话生效。你在对话中给出的称呼会被自动识别并记忆。',
+      intro: '设定DeepSeek Harness如何自称以及对你的称呼。在任意会话里说一句「叫我X」或「你叫X」会自动写进这里，之后所有会话沿用；也可以直接改下面的字段。',
       selfLabel: 'DeepSeek Harness 的自称',
       selfHint: '它提到自己时用这个名字',
       selfPlaceholder: '例如：小鲸鱼',
@@ -47,7 +47,7 @@ window.__ModuleLoader__.load({
     const EN = {
       label: 'Names',
       title: 'Agent names',
-      intro: 'Set how DeepSeek Harness refers to itself and how it addresses you. Saved values apply to every session from the next turn on. A name you give inside a conversation is recognized and remembered.',
+      intro: 'Set how DeepSeek Harness refers to itself and how it addresses you. Say "call me X" or "call yourself X" in any conversation and it is saved here for every later session; you can also edit the fields directly.',
       selfLabel: 'DeepSeek Harness calls itself',
       selfHint: 'The name it uses when it talks about itself',
       selfPlaceholder: 'e.g. Little Whale',
